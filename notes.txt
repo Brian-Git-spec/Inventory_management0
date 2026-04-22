@@ -1,0 +1,14 @@
+Check if the roles exist:
+SELECT * FROM roles;
+(Should show: 1|admin, 2|client, 3|employee)
+
+Check if the admin user exists:
+SELECT * FROM users;
+(Should show: 1|Kelvin|Kamau|Voke|...|1)
+
+Confirm the relationship:
+SELECT users.username, roles.name FROM users JOIN roles ON users.role_id = roles.id;
+(Should show: Voke|admin)
+
+SELECT id, username, email, role_id FROM users;
+(shows user details)
